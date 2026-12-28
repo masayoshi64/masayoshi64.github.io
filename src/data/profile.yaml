@@ -37,8 +37,8 @@ highlights:
   - tag: PTCG AI Battle Challenge
     award: true
     text:
-      ja: ポケモンカードゲーム AI Battle Challenge の Second Round で優勝しました。
-      en: Won the Second Round of the Pokémon TCG AI Battle Challenge.
+      ja: ポケモンカードゲームAIの世界大会で優勝しました。
+      en: Won the global Pokémon TCG AI competition.
   - tag: ICML 2026
     text:
       ja: "[Inference-Aware Meta-Alignment of LLMs via Non-Linear GRPO](https://arxiv.org/abs/2602.01603) が採択されました。"
