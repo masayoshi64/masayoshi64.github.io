@@ -96,7 +96,7 @@ competitions:
       ja: ポケモンカードゲーム AI Battle Challenge Second Round
       en: Pokémon TCG AI Battle Challenge, Second Round
   - year: 2026
-    result: { ja: 金メダル (8位), en: Gold Medal (8th) }
+    result: { ja: 金メダル, en: Gold Medal }
     name:
       ja: "Kaggle: The Pokémon Company - PTCG AI Battle Challenge Simulation"
       en: "Kaggle: The Pokémon Company - PTCG AI Battle Challenge Simulation"
