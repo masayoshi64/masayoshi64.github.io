@@ -218,7 +218,7 @@ const affiliationLines = cut > 0 ? [affiliation.slice(0, cut), affiliation.slice
 
   .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
     margin-bottom: 56px;
     border-top: 1px solid var(--rule);
     border-left: 1px solid var(--rule);

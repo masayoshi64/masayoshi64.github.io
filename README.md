@@ -10,7 +10,7 @@
 
 ## 内容の更新
 - 論文・発表: `src/data/publications.yaml` (日本語版・英語版で共通)
-- プロフィール・職歴・学歴・ハイライト・バッジ: `src/data/profile.yaml` (`ja` / `en` を両方書きます)
+- プロフィール・職歴・学歴・ハイライト・コンペティション実績・バッジ: `src/data/profile.yaml` (`ja` / `en` を両方書きます)
 - メニューや見出しなどの文言: `src/lib/site.ts` の `UI`
 - プロフィール写真: `public/profile.jpg`
 
@@ -20,6 +20,6 @@
 | `/`, `/en/` | トップ (プロフィール + ハイライト + 最近の論文) |
 | `/works/`, `/en/works/` | 研究 (論文・発表一覧) |
 | `/profile/`, `/en/profile/` | プロフィール (職歴・学歴) |
-| `/others/`, `/en/others/` | その他 (バッジ) |
+| `/others/`, `/en/others/` | その他 (コンペティション実績・バッジ) |
 
 旧 URL (`/fixed/works/` など) は新しい URL へリダイレクトされます。

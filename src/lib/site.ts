@@ -42,6 +42,7 @@ export interface Profile {
   highlights: { tag: string; award?: boolean; text: Localized }[];
   experience: TimelineItem[];
   education: TimelineItem[];
+  competitions: { year: number; result: Localized; name: Localized; url?: string }[];
   badges: { label: string; url: string; image: string }[];
 }
 
@@ -76,6 +77,7 @@ export const UI = {
     experience: "職歴",
     education: "学歴",
     present: "現在",
+    competitions: "コンペティション",
     activities: "競技プログラミング・アウトプット",
     equal: "* 共同第一著者",
     toggleTheme: "テーマを切り替え",
@@ -93,6 +95,7 @@ export const UI = {
     experience: "Experience",
     education: "Education",
     present: "present",
+    competitions: "Competitions",
     activities: "Competitive Programming & Writing",
     equal: "* Equal contribution",
     toggleTheme: "Toggle theme",

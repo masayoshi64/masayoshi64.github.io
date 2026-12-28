@@ -34,6 +34,11 @@ social:
 
 # トップページのハイライト (上から順に表示)
 highlights:
+  - tag: PTCG AI Battle Challenge
+    award: true
+    text:
+      ja: ポケモンカードゲームAIの世界大会で優勝しました。
+      en: Won the global Pokémon TCG AI competition.
   - tag: ICML 2026
     text:
       ja: "[Inference-Aware Meta-Alignment of LLMs via Non-Linear GRPO](https://arxiv.org/abs/2602.01603) が採択されました。"
@@ -82,6 +87,26 @@ education:
   - period: 2018.04 – 2020.03
     org: { ja: 東京大学 教養学部, en: "The University of Tokyo, College of Arts and Sciences" }
     role: { ja: 理科一類, en: Natural Sciences I }
+
+# 「その他」ページのコンペティション実績 (上から順に表示。url は任意)
+competitions:
+  - year: 2026
+    result: { ja: 優勝, en: Winner }
+    name:
+      ja: ポケモンカードゲーム AI Battle Challenge Second Round
+      en: Pokémon TCG AI Battle Challenge, Second Round
+  - year: 2026
+    result: { ja: 金メダル, en: Gold Medal }
+    name:
+      ja: "Kaggle: The Pokémon Company - PTCG AI Battle Challenge Simulation"
+      en: "Kaggle: The Pokémon Company - PTCG AI Battle Challenge Simulation"
+    url: https://www.kaggle.com/competitions/pokemon-tcg-ai-battle
+  - year: 2026
+    result: { ja: 銀メダル (ソロ), en: Silver Medal (Solo) }
+    name:
+      ja: "Kaggle: Kaggriculture"
+      en: "Kaggle: Kaggriculture"
+    url: https://www.kaggle.com/competitions/kaggriculture
 
 # 「その他」ページのバッジ
 badges:
