@@ -67,7 +67,7 @@ export const UI = {
   ja: {
     nav: { home: "ホーム", works: "業績", profile: "プロフィール", others: "その他" },
     title: { home: "", works: "業績", profile: "プロフィール", others: "その他" },
-    description: "高倉 将吉 (Shokichi Takakura) — LINEヤフー株式会社 主任リサーチエンジニア。機械学習・最適化・プライバシー保護技術の研究。",
+    description: "高倉 将吉 (Shokichi Takakura) — LINEヤフー株式会社 チーフリサーチエンジニア。機械学習・最適化・プライバシー保護技術の研究。",
     highlights: "Highlights",
     recent: "最近の論文",
     seeAll: "すべて見る →",
